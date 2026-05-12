@@ -1,0 +1,14 @@
+{
+    "layers": {
+        "humanoid": [
+            {
+                "texture": "tutorial:enderium_layer_1"
+            }
+        ],
+        "humanoid_leggings": [
+            {
+                "texture": "tutorial:enderium_layer_2"
+            }
+        ]
+    }
+}
